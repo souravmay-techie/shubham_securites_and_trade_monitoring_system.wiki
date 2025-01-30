@@ -11,3 +11,6 @@
   * once these criteria are meet it will punch the trade in broker. right now we have integration with one broker only.
   * user can sponge another rule based on the output of one rule.
   * this way we can allow the application to find its way
+
+## Branch and their purpose
+  * [Rust_practice_branch](Rust_practice_branch) 
